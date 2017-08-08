@@ -29,3 +29,13 @@ word-wrap:break-word则带有怜悯之心，如果这一行文字有可以换行
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
+
+## angularjs 高亮搜索结果
+
+[搜索关键字高亮示例](http://www.jb51.net/article/109081.htm)
+
+$& 表示取正则匹配到的, 并且结合[ng-bind-html](http://www.runoob.com/angularjs/ng-ng-bind-html.html)将内容绑定到 HTML 元素上
+
+    var regex = new RegExp(search, 'gi')
+    var result = text.replace(regex, '<span class="highlightedText">$&</span>');
+    return $sce.trustAsHtml(result);
