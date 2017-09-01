@@ -39,3 +39,10 @@ $& 表示取正则匹配到的, 并且结合[ng-bind-html](http://www.runoob.com
     var regex = new RegExp(search, 'gi')
     var result = text.replace(regex, '<span class="highlightedText">$&</span>');
     return $sce.trustAsHtml(result);
+
+
+## 背景颜色渐进
+
+background: linear-gradient(to right, rgba(199, 37, 44, 0.8), rgba(213, 89, 46, 0.8));
+
+或者直接放合适的图片
